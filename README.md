@@ -23,4 +23,4 @@ Only the power-up's own files go in the zip; this README, the licence and the
 The [power-ups guide](https://github.com/4pi-io/powerups) has the format, the limits and
 everything your script can call.
 
-Licensed under the [MIT licence](LICENSE): make it yours.
+Licensed under the [Apache License 2.0](LICENSE): make it yours.
